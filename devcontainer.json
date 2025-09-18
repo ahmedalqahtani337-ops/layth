@@ -1,0 +1,13 @@
+{
+    "name": "Flutter Development",
+    "image": "mcr.microsoft.com/vscode/devcontainers/dart:latest",
+    "settings": {
+        "dart.sdkPath": "/workspaces/${localWorkspaceFolderBasename}/flutter/bin/dart",
+        "flutter.sdkPath": "/workspaces/${localWorkspaceFolderBasename}/flutter"
+    },
+    "extensions": [
+        "dart-code.flutter",
+        "dart-code.dart-code"
+    ],
+    "postCreateCommand": "git clone https://github.com/flutter/flutter.git --depth 1 && export PATH=\"\$PATH:$(pwd)/flutter/bin\" && flutter doctor"
+}
